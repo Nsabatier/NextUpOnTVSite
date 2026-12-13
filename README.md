@@ -10,19 +10,13 @@ Site statique de présentation de l’application iPhone **Next Up On TV**.
 
 ## Fichiers utiles
 
-```text
-index.html             page d’accueil
-privacy.html           politique de confidentialité
-support.html           aide et questions fréquentes
-assets/styles.css      apparence du site
-assets/script.js       menu et année automatique
-assets/app-icon.png    icône de l’application
-assets/screenshots/    captures d’écran de l’application
-```
+- `index.html` et `en/index.html` contiennent les accueils français et anglais et les nouveautés des versions principales, sans dates.
+- `assets/home.css` et `assets/home.js` gèrent la présentation et l’agrandissement des captures.
+- `assets/fr/` et `assets/en/` contiennent les captures iPhone de chaque langue.
+- `assets/script.js` gère la préférence de langue et l’année du pied de page.
+- `support.html`, `privacy.html` et leurs équivalents dans `en/` utilisent `assets/styles.css`.
 
-Les autres fichiers présents dans le dépôt servent uniquement à produire
-l’aperçu privé proposé pendant la création du site. Cloudflare Pages peut
-publier directement les fichiers statiques ci-dessus.
+La branche `main` du dépôt `Nsabatier/NextUpOnTVSite` alimente Cloudflare Pages pour https://nextupontv.app/. Le site est statique et ne nécessite aucune compilation.
 
 ## Élément à vérifier après chaque mise à jour de l’app
 

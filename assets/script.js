@@ -49,7 +49,10 @@ if (automaticLanguageTarget) {
     || (!savedLanguage && !supportedBrowserLanguage?.toLowerCase().startsWith("fr"));
 
   if (prefersEnglish) {
-    window.location.replace(automaticLanguageTarget.href);
+    const target = new URL(automaticLanguageTarget.href);
+    target.search = window.location.search;
+    target.hash = window.location.hash;
+    window.location.replace(target.href);
   }
 }
 
